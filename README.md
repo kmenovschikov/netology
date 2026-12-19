@@ -177,6 +177,7 @@
 |                2 DevOps и SRE
 |                3 Процессы CI-CD
 |                4 Jenkins
+|                5 Teamcity
 |
 ├───Bash  
 │   │   💻 1 Переменные и условные операторы  
